@@ -1,0 +1,4 @@
+CS204/Ugugdliin_butets/3.0
+CS205/Programming_Fundamentals/3.0
+CS206/Data_Structures/3.0
+
